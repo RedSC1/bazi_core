@@ -20,6 +20,25 @@ List<BaziDateCandidate> onDate(int y, int m, int d, {BaziOptions? options}) =>
       ),
     );
 void main() {
+  test('one civil date stays one date with distinct UTC and UT1', () {
+    for (final offset in [480.0, -300.0]) {
+      for (final year in [2000, 2003, 2026]) {
+        final rows = onDate(
+          year,
+          2,
+          19,
+          options: BaziOptions(
+            calendarOptions: CalendarOptions(utcOffsetMinutes: offset),
+          ),
+        );
+        expect(rows, hasLength(1));
+        final sample = rows.single.sampleTime;
+        expect([sample.year, sample.month, sample.day], [year, 2, 19]);
+        expect(sample.hour, 12);
+      }
+    }
+  });
+
   test('normal date and full chart round trip', () {
     final source = clock(2026, 2, 19, 10, 30),
         c = BaziChart.fromZonedTime(source);

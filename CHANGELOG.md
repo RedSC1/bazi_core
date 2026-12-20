@@ -1,3 +1,8 @@
+## 1.3.1
+
+- 修复 UTC 与 UT1 分离后反查民用日期跨日的问题，保持节气、早晚子时和反查边界口径一致。
+- 同步 `ephemeris_lite` 1.3.1 和新版 JS 对拍，项目原创代码采用 Apache-2.0，第三方许可不变。
+
 ## 1.1.0
 
 - 增加 `BaziChart.fromSolarDay()` 与 `BaziChart.fromLunarDay()`，日期与出生时辰分别传入；农历转换和排盘共用同一组历法及时区选项。

@@ -107,7 +107,7 @@ double _noon(CalendarDate c) =>
 CalendarDate _addDate(CalendarDate c, int days) =>
     _date(calendarDateFromJulianDay(_noon(c) + days));
 double _dateStart(CalendarDate c, BaziOptions o) =>
-    _noon(c) - 0.5 - o.utcOffsetMinutes / 1440;
+    utcToUt1(_noon(c) - 0.5 - o.utcOffsetMinutes / 1440);
 bool _sameDate(CalendarDate a, CalendarDate b) =>
     a.year == b.year && a.month == b.month && a.day == b.day;
 bool _matches(int value, int? target) => target == null || value == target;
@@ -201,7 +201,7 @@ List<BaziDateCandidate> searchBaziDates(BaziDateSearchQuery q) {
       d = _addDate(d, q.day == null ? 1 : 60)
     ) {
       final jie = _jieOnDate(d, o);
-      final noon = _dateStart(d, o) + 0.5,
+      final noon = utcToUt1(_noon(d) - o.utcOffsetMinutes / 1440),
           normal = noon < w.start
               ? w.start
               : noon > w.end - 1 / 86400

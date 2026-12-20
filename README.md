@@ -12,13 +12,13 @@
 
 排盘所用民用日期范围跟随内核，为天文纪年 −6000～10000 年；年 `0` 表示公元前 1 年。该范围表示接口可计算的目标区间，不代表所有年代具有相同精度；历史历法和 ΔT 的限制以 `ephemeris_lite` 文档为准。
 
-当前稳定版本：`1.1.0`。
+当前稳定版本：`1.3.1`。
 
 ## 安装
 
 ```yaml
 dependencies:
-  bazi_core: ^1.1.0
+  bazi_core: ^1.3.1
 ```
 
 运行 `dart pub get`，Flutter 项目使用 `flutter pub get`。
@@ -165,8 +165,8 @@ node /tmp/bazi-web-smoke.js
 
 ## 许可
 
-新实现移植自本项目 MPL-2.0 的 `bazi-lite`，采用 MPL-2.0，见 [LICENSE](https://github.com/RedSC1/bazi_core/blob/main/LICENSE)。
-旧版 MIT 实现的许可保留在其 Git 历史中；依赖来源见
+自 1.3.1 起，本项目原创实现采用 Apache-2.0，与 `bazi-lite` 对齐，见 [LICENSE](https://github.com/RedSC1/bazi_core/blob/main/LICENSE)。
+此前版本的许可保留在其 Git 历史中；依赖来源见
 [第三方说明](https://github.com/RedSC1/bazi_core/blob/main/THIRD_PARTY_NOTICES.zh-CN.md)。
 
 ## 扩展规则与完整接口表

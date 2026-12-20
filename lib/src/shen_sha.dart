@@ -1,4 +1,4 @@
-// Port of bazi-lite/src/shen-sha.ts. MPL-2.0.
+// Port of bazi-lite/src/shen-sha.ts. Apache-2.0.
 part of '../bazi_core.dart';
 
 const shenShaNameTable = [

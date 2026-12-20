@@ -10,13 +10,13 @@ Astronomy and Chinese-calendar calculations use `ephemeris_lite`.
 > **Breaking release:** version 1.x is not API-compatible with the old 0.6.x
 > implementation. See the [migration guide](./doc/migration.md).
 
-Current stable version: `1.1.0`.
+Current stable version: `1.3.1`.
 
 ## Installation
 
 ```yaml
 dependencies:
-  bazi_core: ^1.1.0
+  bazi_core: ^1.3.1
 ```
 
 ## Create a chart
@@ -64,5 +64,6 @@ Run `dart analyze`, `dart test`, and
 `dart run example/bazi_core_example.dart`. See the [API map](./doc/api-map.md)
 and [migration guide](./doc/migration.md).
 
-MPL-2.0. The prior 0.6.x implementation retains its original license in Git
-history.
+Project-owned code is licensed under Apache-2.0 as of 1.3.1. Earlier releases
+retain their original licenses in Git history; the independent ephemeris
+dependency retains its own third-party notices.

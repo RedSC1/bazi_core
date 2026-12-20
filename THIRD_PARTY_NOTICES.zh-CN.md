@@ -4,7 +4,7 @@
 https://github.com/RedSC1/js-ephemeris-lite/tree/main/packages/bazi
 
 八字规则、默认规则表及测试用 C++ 实现由本项目自行编写和维护。
-新实现遵循源实现的 MPL-2.0，完整条款见 `LICENSE`。
+新实现遵循源实现的 Apache-2.0，完整条款见 `LICENSE`。
 
 ## ephemeris_lite
 
