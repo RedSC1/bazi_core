@@ -10,13 +10,13 @@ Astronomy and Chinese-calendar calculations use `ephemeris_lite`.
 > **Breaking release:** version 1.x is not API-compatible with the old 0.6.x
 > implementation. See the [migration guide](./doc/migration.md).
 
-Current stable version: `1.3.1`.
+**1.4.0** — Uses the compact tables in `ephemeris_lite` ^1.4.0. Chart, Shen Sha, fortune and reverse lookup APIs are unchanged.
 
 ## Installation
 
 ```yaml
 dependencies:
-  bazi_core: ^1.3.1
+  bazi_core: ^1.4.0
 ```
 
 ## Create a chart
